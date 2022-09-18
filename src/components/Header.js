@@ -46,7 +46,7 @@ const Header = () => {
     }
 
     setLastScrollY(currentScroll);
-  }, 10);
+  }, 100);
 
   useEffect(() => {
     window.addEventListener('scroll', onScroll);
@@ -64,7 +64,7 @@ const Header = () => {
     <StyledHeader isShow={isShow}>
       <NavContainer>
         <Logo to="/" onClick={() => scroll.scrollToTop()}>
-          lianpaulm.
+          lp.
         </Logo>
 
         <Navbar>

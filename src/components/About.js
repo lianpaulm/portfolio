@@ -13,7 +13,7 @@ const About = () => {
   return (
     <StyledAbout id="about">
       <Container>
-        <Heading>About Me</Heading>
+        <Heading>About me</Heading>
         <Text>
           <p>
             Hello! My name is <span>Lian Paul</span> and I’m a web developer
@@ -47,7 +47,7 @@ const About = () => {
               </ul>
             </div>
             <div>
-              <p>Libraries</p>
+              <p>Libraries & Frameworks</p>
               <ul>
                 {skills.libraries.map((item, i) => {
                   return (

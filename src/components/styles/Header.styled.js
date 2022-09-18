@@ -1,6 +1,7 @@
 import styled from 'styled-components';
 import { Link as LinkR } from 'react-router-dom';
 import { Link as LinkS } from 'react-scroll';
+import { device } from './Theme';
 
 export const StyledHeader = styled.header`
   height: 4.3rem;
@@ -15,12 +16,24 @@ export const StyledHeader = styled.header`
   z-index: 100;
   transform: translateY(${({ isShow }) => (isShow ? '0' : '-100%')});
   transition: ${({ theme }) => theme.transition};
+
+  @media ${device.tablet} {
+    height: 3.8rem;
+  }
 `;
 
 export const Logo = styled(LinkR)`
-  font-family: 'Suez One', serif;
-  font-size: 1.4rem;
-  color: ${({ theme }) => theme.colors.primary};
+  /* font-family: 'Suez One', serif; */
+  /* font-size: 1.4rem; */
+  /* color: ${({ theme }) => theme.colors.primary}; */
+  font-family: monospace;
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: ${({ theme }) => theme.colors.text};
+
+  @media ${device.tablet} {
+    font-size: 1.5rem;
+  }
 `;
 
 export const NavContainer = styled.div`
@@ -31,15 +44,19 @@ export const NavContainer = styled.div`
   max-width: ${({ theme }) => theme.maxWidth};
   margin: 0 auto;
   padding: 0 1.8rem;
+
+  @media ${device.mobile} {
+    padding: 0 1.2rem;
+  }
 `;
 
 export const Navbar = styled.nav`
   ul {
     display: flex;
-    gap: 1.3rem;
+    gap: 1.4rem;
   }
 
-  @media screen and (max-width: 768px) {
+  @media ${device.tablet} {
     display: none;
   }
 `;
@@ -48,7 +65,7 @@ export const NavLinkS = styled(LinkS)`
   color: ${({ theme }) => theme.colors.text};
   padding: 0.3rem 0.5rem;
   text-transform: capitalize;
-  font-weight: 700;
+  font-weight: 600;
 
   &:hover,
   &.active {
@@ -59,7 +76,7 @@ export const NavLinkS = styled(LinkS)`
 export const MenuIcon = styled.button`
   display: none;
 
-  @media screen and (max-width: 768px) {
+  @media ${device.tablet} {
     display: block;
     font-size: 1.9rem;
     color: ${({ theme }) => theme.colors.text};

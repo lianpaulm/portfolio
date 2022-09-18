@@ -60,6 +60,7 @@ h2,
 h3,
 h4 {
   font-family: ${({ theme }) => theme.fonts.heading};
+  /* color: #222; */
   line-height: 1.25;
 }
 

@@ -1,10 +1,10 @@
 export const base = {
-  breakpoints: ['768px'],
   fonts: {
     heading: "'Fraunces', serif;",
-    body: "'Lato', sans-serif",
+    body: "'Poppins', sans-serif",
+    heading2: "'Lato', sans-serif",
+    body2: "'Suez One', serif",
   },
-  fontSizes: ['12px', '14px', '16px', '20px', '24px'],
   borderRadius: '4px',
   transition: '250ms',
   shadow: ['-10px 0px 30px -15px #333'],
@@ -17,4 +17,18 @@ export const main = {
   accent: '#ffffff',
   heading: '#000000',
   text: '#333333',
+};
+
+const size = {
+  mobile: '600px',
+  tablet: '768px',
+  laptop: '980px',
+  desktop: '1440',
+};
+
+export const device = {
+  mobile: `(max-width: ${size.mobile})`,
+  tablet: `(max-width: ${size.tablet})`,
+  laptop: `(max-width: ${size.laptop})`,
+  desktop: `(max-width: ${size.desktop})`,
 };

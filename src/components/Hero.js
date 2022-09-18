@@ -1,6 +1,10 @@
 import React from 'react';
-import { HeroContainer, HeroText, StyledHero } from './styles/Hero.styled';
-import StyledButton from './styles/Button.styled';
+import {
+  HeroContainer,
+  HeroText,
+  StyledHero,
+  Button,
+} from './styles/Hero.styled';
 import SocialLinks from './SocialLinks';
 
 const Hero = () => {
@@ -9,8 +13,11 @@ const Hero = () => {
       <HeroContainer>
         <HeroText>
           <h1>Hi! I am Lian Paul</h1>
-          <h2>Front end developer</h2>
-          <StyledButton>Download Resume</StyledButton>
+          <p>
+            A Frontend Developer who creates UX rich performat websites and web
+            applications.
+          </p>
+          <Button>Download Resume</Button>
           <SocialLinks />
         </HeroText>
       </HeroContainer>
