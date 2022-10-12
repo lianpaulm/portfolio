@@ -56,22 +56,34 @@ export const FormControl = styled.div`
   flex-direction: column;
 
   label {
+    font-size: 0.95rem;
     margin-bottom: 0.2rem;
-    font-weight: 600;
+    font-weight: 500;
   }
 
   input,
   textarea {
-    padding: 0.6rem 0.7rem 0.7rem;
+    padding: 0.55rem 0.8rem 0.6rem;
     max-width: 100%;
+    min-width: 100%;
     font-size: 1rem;
     border: 1px solid #a1a1a1;
-    border-radius: 2px;
+    border-radius: 4px;
   }
 
   input:focus,
   textarea:focus {
-    border-color: #000;
+    outline-offset: unset;
+    /* outline: 1px solid ${({ theme }) => theme.colors.primary};
+    border-color: ${({ theme }) => theme.colors.primary}; */
+    outline: 1px solid currentColor;
+    border-color: currentColor;
+  }
+
+  input.invalid,
+  textarea.invalid {
+    border: 1px solid hsl(0, 100%, 74%);
+    outline: 1px solid hsl(0, 100%, 74%);
   }
 
   @media ${device.mobile} {
@@ -88,12 +100,15 @@ export const FormControl = styled.div`
 `;
 
 export const Button = styled.button`
-  padding: 0.8em 1.5em;
-  border-radius: 2px;
+  padding: 1em 0.9em;
+  border-radius: 4px;
   background: ${({ theme }) => theme.colors.primary};
   font-size: 1rem;
   color: #fff;
   transition: ${({ theme }) => theme.transition};
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
 
   &:hover,
   &:focus {
@@ -124,10 +139,6 @@ export const Info = styled.ul`
       letter-spacing: 0.5px;
       max-width: 18rem;
     }
-
-    /* &:first-child {
-      font-size: 1.09rem;
-    } */
 
     &:last-child {
       align-items: flex-start;
@@ -166,4 +177,12 @@ export const Info = styled.ul`
       }
     }
   }
+`;
+
+export const Error = styled.p`
+  color: hsl(0, 100%, 74%);
+  font-size: 0.78rem;
+  padding-top: 0.5rem;
+  line-height: 1;
+  font-weight: 600;
 `;

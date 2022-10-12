@@ -1,6 +1,8 @@
-import React, { useState } from 'react';
+import React, { useRef } from 'react';
 import emailjs from '@emailjs/browser';
 import { contactInfo } from '../data';
+import { FiSend } from 'react-icons/fi';
+import { useForm } from 'react-hook-form';
 import {
   Button,
   Col,
@@ -11,21 +13,26 @@ import {
   Info,
   Row,
   StyledContact,
+  Error,
 } from './styles/Contact.styled';
 
 const Contact = () => {
-  const [name, setName] = useState('');
-  const [email, setEmail] = useState('');
-  const [message, setMessage] = useState('');
+  const {
+    register,
+    handleSubmit,
+    formState: { errors },
+    reset,
+  } = useForm();
 
-  const submitHandler = (e) => {
-    e.preventDefault();
+  const form = useRef();
 
+  const submitHandler = (data) => {
+    console.log(data);
     emailjs
       .sendForm(
         'service_npi6kbb',
         'template_ac8fzpe',
-        e.target,
+        form.current,
         'RA9xI5MkfucVZepw5'
       )
       .then(
@@ -36,10 +43,7 @@ const Contact = () => {
           console.log(error.text);
         }
       );
-
-    setName('');
-    setEmail('');
-    setMessage('');
+    reset();
   };
 
   return (
@@ -48,41 +52,52 @@ const Contact = () => {
         <Heading>Get in touch</Heading>
         <Row>
           <Col>
-            <Form onSubmit={submitHandler}>
+            <Form ref={form} onSubmit={handleSubmit(submitHandler)}>
               <FormControl>
                 <label htmlFor="name">Name</label>
                 <input
                   type="text"
                   id="name"
-                  value={name}
-                  onChange={(e) => setName(e.target.value)}
                   name="name"
-                  required={true}
+                  className={errors.name && 'invalid'}
+                  {...register('name', { required: 'Name is required' })}
                 />
+                {errors.name && <Error>{errors.name.message}</Error>}
               </FormControl>
+
               <FormControl>
                 <label htmlFor="email">Email</label>
                 <input
-                  type="email"
                   id="email"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
                   name="email"
-                  required={true}
+                  className={errors.email && 'invalid'}
+                  {...register('email', {
+                    required: 'Email is required',
+                    pattern: {
+                      value: /^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/,
+                      message: 'Invalid email address',
+                    },
+                  })}
                 />
+                {errors.email && <Error>{errors.email.message}</Error>}
               </FormControl>
+
               <FormControl>
                 <label htmlFor="message">Message</label>
                 <textarea
                   id="message"
-                  rows="4"
-                  value={message}
-                  onChange={(e) => setMessage(e.target.value)}
                   name="message"
-                  required={true}
+                  rows="4"
+                  className={errors.message && 'invalid'}
+                  {...register('message', {
+                    required: 'Message is required',
+                  })}
                 />
+                {errors.message && <Error>{errors.message.message}</Error>}
               </FormControl>
-              <Button type="submit">Send Message</Button>
+              <Button type="submit">
+                <FiSend /> Send Message
+              </Button>
             </Form>
           </Col>
           <Col>
