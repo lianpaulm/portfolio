@@ -8,7 +8,7 @@ import {
   Desc,
   Technologies,
   Links,
-  Image,
+  ImageLink,
 } from './styles/Projects.styled';
 
 import { FiExternalLink, FiGithub } from 'react-icons/fi';
@@ -60,9 +60,15 @@ const Projects = () => {
                     </a>
                   </Links>
                 </Desc>
-                <Image className="img">
+
+                <ImageLink
+                  className="img"
+                  href={links.live}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <img src={image} alt={title} />
-                </Image>
+                </ImageLink>
               </Card>
             );
           })}

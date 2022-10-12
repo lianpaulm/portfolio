@@ -47,20 +47,20 @@ export const socialLinks = [
 export const projects = [
   {
     id: 1,
-    subtitle: 'Bakery Website',
+    subtitle: 'Ecommerce Website',
     title: 'BakedbyLey',
     description:
-      'A web app for visualizing personalized Spotify data. View your top artists, top tracks, recently played tracks, and detailed audio information about each track. Create and save new playlists of recommended tracks based on your existing playlists and more.',
+      'A web app for visualizing personalized Spotify data. View your top artists, top tracks, recently played tracks, and detailed audio information about each track.',
     technologies: ['React', 'Redux', 'Node.js', 'Express', 'MongoDB'],
     links: {
-      live: '/',
+      live: 'https://bakedbyley.vercel.app/',
       github: 'https://github.com/lianpaulm/bakedbyley-capstone-project',
     },
-    image: '/images/thumbnail.png',
+    image: '/images/thumbnail1.png',
   },
   {
     id: 2,
-    subtitle: 'Entertainment Web App',
+    subtitle: 'API Connected Web App',
     title: 'Entertainment',
     description:
       'An entertainment web app built with Next.js and Styled Components that allows users to search for movies and tv shows as well as viewing relevant information.',
@@ -69,7 +69,7 @@ export const projects = [
       live: 'https://lp-entertainment.vercel.app/',
       github: 'https://github.com/lianpaulm/entertainment-web-app',
     },
-    image: '/images/thumbnail.png',
+    image: '/images/thumbnail2.png',
   },
 ];
 

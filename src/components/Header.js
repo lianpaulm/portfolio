@@ -46,7 +46,7 @@ const Header = () => {
     }
 
     setLastScrollY(currentScroll);
-  }, 100);
+  }, 1);
 
   useEffect(() => {
     window.addEventListener('scroll', onScroll);

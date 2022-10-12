@@ -16,6 +16,7 @@ export const StyledHeader = styled.header`
   z-index: 100;
   transform: translateY(${({ isShow }) => (isShow ? '0' : '-100%')});
   transition: ${({ theme }) => theme.transition};
+  padding: 0 1.8rem;
 
   @media ${device.tablet} {
     height: 3.8rem;
@@ -43,11 +44,6 @@ export const NavContainer = styled.div`
   width: 100%;
   max-width: ${({ theme }) => theme.maxWidth};
   margin: 0 auto;
-  padding: 0 1.8rem;
-
-  @media ${device.mobile} {
-    padding: 0 1.2rem;
-  }
 `;
 
 export const Navbar = styled.nav`
@@ -62,10 +58,11 @@ export const Navbar = styled.nav`
 `;
 
 export const NavLinkS = styled(LinkS)`
-  color: ${({ theme }) => theme.colors.text};
+  /* color: ${({ theme }) => theme.colors.text}; */
+  color: #000;
   padding: 0.3rem 0.5rem;
   text-transform: capitalize;
-  font-weight: 600;
+  font-weight: 400;
 
   &:hover,
   &.active {

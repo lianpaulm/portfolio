@@ -20,7 +20,7 @@ export const Container = styled.div`
 `;
 
 export const Heading = styled.h2`
-  font-size: 3rem;
+  font-size: 2.5rem;
   margin-bottom: 2rem;
 
   @media ${device.mobile} {
@@ -45,9 +45,9 @@ export const CardsWrapper = styled.div`
 
 export const Card = styled.div`
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 0.9fr 1fr;
   align-items: center;
-  gap: 2rem;
+  gap: 2.5rem;
   width: 100%;
   margin: 0 auto;
   position: relative;
@@ -85,7 +85,9 @@ export const Card = styled.div`
       }
 
       li {
+        color: #fff;
         background-color: transparent;
+        border: 1px solid #fff;
       }
     }
 
@@ -96,7 +98,7 @@ export const Card = styled.div`
       width: 100%;
       height: 100%;
 
-      &::after {
+      &::before {
         content: '';
         position: absolute;
         top: 0;
@@ -142,15 +144,17 @@ export const Card = styled.div`
 
 export const Desc = styled.div`
   h3 {
-    font-size: 0.9rem;
+    font-size: 0.95rem;
     color: ${({ theme }) => theme.colors.primary};
     font-family: ${({ theme }) => theme.fonts.body};
     text-transform: uppercase;
+    font-weight: 400;
   }
 
   h4 {
-    font-size: 1.8rem;
-    font-weight: 900;
+    font-family: ${({ theme }) => theme.fonts.body};
+    font-size: 1.9rem;
+    font-weight: 800;
     margin-bottom: 1rem;
   }
 
@@ -164,7 +168,7 @@ export const Desc = styled.div`
     z-index: 1;
 
     p {
-      background: #fff;
+      background: #f4f4f4;
       padding: 1rem;
       border-radius: 4px;
     }
@@ -175,11 +179,15 @@ export const Technologies = styled.ul`
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.6rem;
 
   li {
     font-size: 0.8rem;
-    background-color: #ffffff;
+    /* color: #f4f4f4;
+    background-color: #333;
+    border: 1px solid #333; */
+    color: #333;
+    background-color: #fff;
     border: 1px solid currentColor;
     padding: 0 0.6em;
     border-radius: 1rem;
@@ -193,9 +201,9 @@ export const Links = styled.div`
   a {
     display: flex;
     align-items: center;
-    gap: 0.2em;
+    gap: 0.45em;
     border: 1px solid ${({ theme }) => theme.colors.primary};
-    padding: 0.2em 1.2em;
+    padding: 0.25em 0.85em;
     border-radius: 4px;
     transition: ${({ theme }) => theme.transition};
     color: ${({ theme }) => theme.colors.primary};
@@ -208,13 +216,41 @@ export const Links = styled.div`
   }
 `;
 
-export const Image = styled.div`
-  cursor: pointer;
+export const ImageLink = styled.a`
+  overflow: hidden;
+  position: relative;
+
+  img {
+    transition: 200ms;
+  }
+
+  &::after {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.25);
+    transition: 200ms;
+    opacity: 0;
+  }
+
+  &:hover {
+    &::after {
+      opacity: 1;
+    }
+
+    img {
+      transform: scale(1.03);
+    }
+  }
 
   @media screen and (min-width: 980px) {
     img {
       margin-left: auto;
-      max-width: 36.1875rem;
+      max-width: 32rem;
     }
   }
 `;

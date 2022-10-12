@@ -8,7 +8,7 @@ export const base = {
   borderRadius: '4px',
   transition: '250ms',
   shadow: ['-10px 0px 30px -15px #333'],
-  maxWidth: '1240px',
+  maxWidth: '1000px',
 };
 
 export const main = {
