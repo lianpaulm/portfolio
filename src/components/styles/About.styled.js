@@ -21,8 +21,8 @@ export const Container = styled.div`
 `;
 
 export const Text = styled.div`
-  max-width: 45rem;
-  margin-bottom: 3rem;
+  max-width: 47.5rem;
+  margin-bottom: 4rem;
 
   p:first-child {
     margin-bottom: 1rem;
@@ -48,22 +48,34 @@ export const Text = styled.div`
 export const Skills = styled.div`
   h4 {
     font-size: 1.4rem;
+    font-weight: 500;
     letter-spacing: 1px;
-    /* color: ${({ theme }) => theme.colors.primary}; */
-    margin-bottom: 1rem;
+    margin-bottom: 2rem;
   }
 
   section {
-    display: flex;
-    gap: 4rem;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 2rem 0;
     margin-bottom: 1rem;
+
+    div {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    svg {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
 
     p {
       font-weight: 600;
-      margin-bottom: 0.6rem;
+      text-align: center;
     }
 
-    li {
+    /* li {
       display: flex;
       align-items: center;
       gap: 0.3rem;
@@ -72,7 +84,7 @@ export const Skills = styled.div`
         color: ${({ theme }) => theme.colors.primary};
         margin-left: -0.3rem;
       }
-    }
+    } */
   }
 
   @media ${device.tablet} {

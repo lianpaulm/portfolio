@@ -29,7 +29,7 @@ body {
   font-family: ${({ theme }) => theme.fonts.body};
   color: ${({ theme }) => theme.colors.text};
   background:  #fff;
-  line-height: 1.5;
+  line-height: 1.6;
 }
 
 ul {

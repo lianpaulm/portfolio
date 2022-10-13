@@ -1,7 +1,7 @@
 import React from 'react';
 import { Container, StyledAbout, Text, Skills } from './styles/About.styled';
 
-import { skills } from '../data';
+import { expertise } from '../data';
 import { Heading } from './styles/SharedStyles';
 
 const About = () => {
@@ -26,6 +26,20 @@ const About = () => {
         </Text>
 
         <Skills>
+          <h4>Top Expertise</h4>
+          <section>
+            {expertise.map((item, i) => {
+              return (
+                <div key={i}>
+                  {item.icon}
+                  <p>{item.text}</p>
+                </div>
+              );
+            })}
+          </section>
+        </Skills>
+
+        {/* <Skills>
           <h4>Top Expertise</h4>
           <section>
             <div>
@@ -69,7 +83,7 @@ const About = () => {
             </div>
           </section>
 
-          {/* <section>
+          <section>
             <div>
               <p className="experience-with">
                 Here are a few technologies I’ve been experience working with
@@ -85,8 +99,8 @@ const About = () => {
                 })}
               </ul>
             </div>
-          </section> */}
-        </Skills>
+          </section>
+        </Skills> */}
       </Container>
     </StyledAbout>
   );

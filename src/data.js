@@ -3,8 +3,22 @@ import {
   FaEnvelope,
   FaGithub,
   FaPhoneAlt,
+  FaSass,
 } from 'react-icons/fa';
 import { MdArrowRight, MdLocationOn } from 'react-icons/md';
+import {
+  SiCss3,
+  SiFigma,
+  SiGit,
+  SiHtml5,
+  SiJavascript,
+  SiMongodb,
+  SiNextdotjs,
+  SiReact,
+  SiRedux,
+  SiSass,
+  SiStyledcomponents,
+} from 'react-icons/si';
 
 export const navLinks = [
   {
@@ -76,10 +90,57 @@ export const projects = [
 export const skills = {
   language: ['Javascript (ES6+)', 'HTML', 'CSS/SASS'],
   libraries: ['React', 'Redux', 'NextJS', 'Styled Components'],
-  tools: ['Git & Github', 'VS Code', 'MongoDB', 'Figma'],
+  tools: ['Git & Github', 'MongoDB', 'Figma'],
   experience: ['Redux', 'Node.js', 'Express', 'MongoDB'],
   icon: <MdArrowRight />,
 };
+
+export const expertise = [
+  {
+    text: 'JavaScript',
+    icon: <SiJavascript />,
+  },
+  {
+    text: 'ReactJS',
+    icon: <SiReact />,
+  },
+  {
+    text: 'Redux',
+    icon: <SiRedux />,
+  },
+  {
+    text: 'Next.js',
+    icon: <SiNextdotjs />,
+  },
+  {
+    text: 'HTML5',
+    icon: <SiHtml5 />,
+  },
+  {
+    text: 'CSS3',
+    icon: <SiCss3 />,
+  },
+  {
+    text: 'SASS',
+    icon: <FaSass />,
+  },
+  {
+    text: 'Styled Components',
+    icon: <SiStyledcomponents />,
+  },
+  {
+    text: 'Git',
+    icon: <SiGit />,
+  },
+  {
+    text: 'Figma',
+    icon: <SiFigma />,
+  },
+  {
+    text: 'MongoDB',
+    icon: <SiMongodb />,
+  },
+];
 
 export const contactInfo = [
   {

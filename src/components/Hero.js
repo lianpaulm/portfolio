@@ -17,7 +17,7 @@ const Hero = () => {
             A Frontend Developer who creates UX rich performat websites and web
             applications.
           </p>
-          <Button>Download Resume</Button>
+          <Button>Checkout my work</Button>
           <SocialLinks />
         </HeroText>
       </HeroContainer>
