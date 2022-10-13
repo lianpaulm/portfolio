@@ -9,12 +9,12 @@ import {
   Container,
   Form,
   FormControl,
-  Heading,
   Info,
   Row,
   StyledContact,
   Error,
 } from './styles/Contact.styled';
+import { Heading } from './styles/SharedStyles';
 
 const Contact = () => {
   const {

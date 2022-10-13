@@ -4,7 +4,6 @@ import {
   Container,
   CardsWrapper,
   Card,
-  Heading,
   Desc,
   Technologies,
   Links,
@@ -13,6 +12,7 @@ import {
 
 import { FiExternalLink, FiGithub } from 'react-icons/fi';
 import { projects } from '../data';
+import { Heading } from './styles/SharedStyles';
 
 const Projects = () => {
   return (

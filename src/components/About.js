@@ -1,13 +1,8 @@
 import React from 'react';
-import {
-  Container,
-  Heading,
-  StyledAbout,
-  Text,
-  Skills,
-} from './styles/About.styled';
+import { Container, StyledAbout, Text, Skills } from './styles/About.styled';
 
 import { skills } from '../data';
+import { Heading } from './styles/SharedStyles';
 
 const About = () => {
   return (

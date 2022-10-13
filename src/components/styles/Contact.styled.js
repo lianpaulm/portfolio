@@ -19,16 +19,6 @@ export const Container = styled.div`
   max-width: 1000px;
 `;
 
-export const Heading = styled.h2`
-  font-size: 2.5rem;
-  margin-bottom: 2rem;
-
-  @media ${device.mobile} {
-    font-size: 2rem;
-    margin-bottom: 1.6rem;
-  }
-`;
-
 export const Row = styled.div`
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -103,7 +93,7 @@ export const Button = styled.button`
   padding: 1em 0.9em;
   border-radius: 4px;
   background: ${({ theme }) => theme.colors.primary};
-  font-size: 1rem;
+  font-size: 0.9rem;
   color: #fff;
   transition: ${({ theme }) => theme.transition};
   display: flex;

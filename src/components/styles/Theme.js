@@ -1,6 +1,6 @@
 export const base = {
   fonts: {
-    heading: "'Fraunces', serif;",
+    heading: "'Poppins', sans-serif",
     body: "'Poppins', sans-serif",
     heading2: "'Lato', sans-serif",
     body2: "'Suez One', serif",

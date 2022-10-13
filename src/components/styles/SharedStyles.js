@@ -7,8 +7,9 @@ export const Container = styled.div`
 `;
 
 export const Heading = styled.h2`
-  font-size: 3rem;
+  font-size: 2.5rem;
   margin-bottom: 2rem;
+  font-weight: 400;
 
   @media ${device.mobile} {
     font-size: 2rem;

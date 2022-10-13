@@ -20,16 +20,6 @@ export const Container = styled.div`
   max-width: 1000px;
 `;
 
-export const Heading = styled.h2`
-  font-size: 2.5rem;
-  margin-bottom: 2rem;
-
-  @media ${device.mobile} {
-    font-size: 2rem;
-    margin-bottom: 1.5rem;
-  }
-`;
-
 export const Text = styled.div`
   max-width: 45rem;
   margin-bottom: 3rem;
