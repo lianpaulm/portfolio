@@ -2,7 +2,6 @@ import React, { useEffect, useState } from 'react';
 import { HiOutlineMenu, HiOutlineX } from 'react-icons/hi';
 import { animateScroll as scroll } from 'react-scroll';
 import { navLinks } from '../data';
-import { debounce } from '../utils/helpers';
 
 // styles
 import {
@@ -18,8 +17,17 @@ import {
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const [isShow, setIsShow] = useState(true);
-  const [lastScrollY, setLastScrollY] = useState(0);
+  const [isShow] = useState(true);
+  const [isChange, setIsChange] = useState(false);
+
+  // change background on scroll
+  const changeBackground = () => {
+    if (window.scrollY >= 1) {
+      setIsChange(true);
+    } else {
+      setIsChange(false);
+    }
+  };
 
   // remove sidebar when width of window is greater then 768px
   const onResize = (e) => {
@@ -29,31 +37,14 @@ const Header = () => {
   };
 
   useEffect(() => {
+    window.addEventListener('scroll', changeBackground);
     window.addEventListener('resize', onResize);
+
     return () => {
+      window.removeEventListener('scroll', changeBackground);
       window.removeEventListener('resize', onResize);
     };
   }, []);
-
-  // navbar hide and show on scroll
-  const onScroll = debounce(() => {
-    const currentScroll = window.scrollY;
-
-    if (currentScroll > lastScrollY) {
-      setIsShow(false);
-    } else if (currentScroll < lastScrollY) {
-      setIsShow(true);
-    }
-
-    setLastScrollY(currentScroll);
-  }, 1);
-
-  useEffect(() => {
-    window.addEventListener('scroll', onScroll);
-    return () => {
-      window.removeEventListener('scroll', onScroll);
-    };
-  }, [lastScrollY, isShow, onScroll]);
 
   // remove scroll when sidebar open
   isOpen
@@ -61,7 +52,7 @@ const Header = () => {
     : (document.body.style.overflow = 'visible');
 
   return (
-    <StyledHeader isShow={isShow}>
+    <StyledHeader isShow={isShow} isChange={isChange}>
       <NavContainer>
         <Logo to="/" onClick={() => scroll.scrollToTop()}>
           lp.

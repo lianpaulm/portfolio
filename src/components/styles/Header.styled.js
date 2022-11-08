@@ -1,22 +1,30 @@
-import styled from 'styled-components';
+import styled, { css } from 'styled-components';
 import { Link as LinkR } from 'react-router-dom';
 import { Link as LinkS } from 'react-scroll';
 import { device } from './Theme';
 
 export const StyledHeader = styled.header`
-  height: 4.3rem;
+  height: 6.3rem;
   width: 100%;
   display: flex;
   align-items: center;
-  background: #fff;
-  box-shadow: ${({ theme, isShow }) => isShow && theme.shadow[0]};
+  background: transparent;
   position: fixed;
   top: 0;
   left: 0;
   z-index: 100;
   transform: translateY(${({ isShow }) => (isShow ? '0' : '-100%')});
-  transition: ${({ theme }) => theme.transition};
+  transition: height ${({ theme }) => theme.transition},
+    background ${({ theme }) => theme.transition};
   padding: 0 1.8rem;
+
+  ${(props) =>
+    props.isChange &&
+    css`
+      height: 4.3rem;
+      background: #fff;
+      border-bottom: 1px solid #e2e8f0;
+    `};
 
   @media ${device.tablet} {
     height: 3.8rem;
@@ -24,10 +32,7 @@ export const StyledHeader = styled.header`
 `;
 
 export const Logo = styled(LinkR)`
-  /* font-family: 'Suez One', serif; */
-  /* font-size: 1.4rem; */
-  /* color: ${({ theme }) => theme.colors.primary}; */
-  font-family: monospace;
+  font-family: ${({ theme }) => theme.fonts.heading};
   font-size: 1.6rem;
   font-weight: 800;
   color: ${({ theme }) => theme.colors.text};
@@ -58,11 +63,11 @@ export const Navbar = styled.nav`
 `;
 
 export const NavLinkS = styled(LinkS)`
-  /* color: ${({ theme }) => theme.colors.text}; */
-  color: #000;
+  color: ${({ theme }) => theme.colors.text};
   padding: 0.3rem 0.5rem;
   text-transform: capitalize;
-  font-weight: 400;
+  font-weight: 500;
+  font-size: 1rem;
 
   &:hover,
   &.active {
