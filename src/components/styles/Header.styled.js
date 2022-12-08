@@ -4,7 +4,7 @@ import { Link as LinkS } from 'react-scroll';
 import { device } from './Theme';
 
 export const StyledHeader = styled.header`
-  height: 6.3rem;
+  height: 6rem;
   width: 100%;
   display: flex;
   align-items: center;
@@ -27,15 +27,22 @@ export const StyledHeader = styled.header`
     `};
 
   @media ${device.tablet} {
-    height: 3.8rem;
+    height: 4.5rem;
+    padding: 0 1.8rem;
+  }
+
+  @media ${device.mobile} {
+    height: 4rem;
+    padding: 0 1.2rem;
   }
 `;
 
 export const Logo = styled(LinkR)`
-  font-family: ${({ theme }) => theme.fonts.heading};
+  font-family: ${({ theme }) => theme.fonts.logo};
   font-size: 1.6rem;
   font-weight: 800;
-  color: ${({ theme }) => theme.colors.text};
+  color: ${({ theme }) => theme.colors.heading};
+  border-radius: ${({ theme }) => theme.borderRadius};
 
   @media ${device.tablet} {
     font-size: 1.5rem;
@@ -52,6 +59,10 @@ export const NavContainer = styled.div`
 `;
 
 export const Navbar = styled.nav`
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+
   ul {
     display: flex;
     gap: 1.4rem;
@@ -63,15 +74,42 @@ export const Navbar = styled.nav`
 `;
 
 export const NavLinkS = styled(LinkS)`
-  color: ${({ theme }) => theme.colors.text};
   padding: 0.3rem 0.5rem;
   text-transform: capitalize;
-  font-weight: 500;
+  font-weight: 400;
   font-size: 1rem;
+  color: ${({ theme }) => theme.colors.heading};
+  transition: ${({ theme }) => theme.transition};
+  border-radius: ${({ theme }) => theme.borderRadius};
 
   &:hover,
   &.active {
     color: ${({ theme }) => theme.colors.primary};
+  }
+
+  @media ${device.tablet} {
+    font-size: 0.95rem;
+  }
+`;
+
+export const Button = styled(LinkR)`
+  display: flex;
+  align-items: center;
+  padding: 0.4rem 0.7rem;
+  background: none;
+  border-radius: ${({ theme }) => theme.borderRadius};
+  color: ${({ theme }) => theme.colors.primary};
+  border: 1px solid currentColor;
+  font-size: 1rem;
+  transition: ${({ theme }) => theme.transition};
+
+  &:hover {
+    background: ${({ theme }) => theme.colors.hoverSecondary};
+    color: ${({ theme }) => theme.colors.primary};
+  }
+
+  @media ${device.tablet} {
+    font-size: 0.95rem;
   }
 `;
 
@@ -102,6 +140,7 @@ export const Sidebar = styled.aside`
   transition: ${({ theme }) => theme.transition};
   visibility: ${({ isOpen }) => (isOpen ? 'visible' : 'hidden')};
   transform: translateX(${({ isOpen }) => (isOpen ? '0' : '100%')});
+  flex-direction: column;
 
   li {
     margin-bottom: 3rem;

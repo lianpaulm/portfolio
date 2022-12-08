@@ -2,8 +2,8 @@ export const base = {
   fonts: {
     heading: "'Poppins', sans-serif",
     body: "'Poppins', sans-serif",
-    heading2: "'Lato', sans-serif",
-    body2: "'Suez One', serif",
+    logo: "'Suez One', serif",
+    mono: "'Roboto Mono', monospace",
   },
   borderRadius: '4px',
   transition: '250ms',
@@ -12,11 +12,12 @@ export const base = {
 };
 
 export const main = {
-  primary: '#5928E5',
+  primary: '#0f7bf1',
   secondary: '#FAEAFF',
-  accent: '#ffffff',
-  heading: '#000000',
+  heading: '#333',
   text: '#333333',
+  hoverPrimary: '#429CFD',
+  hoverSecondary: '#E5F2FF',
 };
 
 const size = {

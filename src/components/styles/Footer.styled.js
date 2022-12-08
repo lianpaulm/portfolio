@@ -5,10 +5,9 @@ export const StyledFooter = styled.footer`
   display: flex;
   justify-content: center;
   align-items: center;
-  background: #222;
+  color: #333;
+  background: #ccc;
   margin-top: 1rem;
-  color: #f4f4f4;
-
   p {
     font-size: 0.9rem;
   }

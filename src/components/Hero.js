@@ -1,25 +1,43 @@
 import React from 'react';
+
 import {
   HeroContainer,
   HeroText,
+  HeroImg,
   StyledHero,
+  ScrollIndicator,
   Button,
 } from './styles/Hero.styled';
-import SocialLinks from './SocialLinks';
+import { HiCode } from 'react-icons/hi';
+import { HeroSVG } from '../data';
 
 const Hero = () => {
   return (
     <StyledHero id="home">
       <HeroContainer>
         <HeroText>
-          <h1>Hi! I am Lian Paul</h1>
-          <p>
-            A Frontend Developer who creates UX rich performat websites and web
-            applications.
+          <p className="greet">Hello 👋, I'm Lian Paul!</p>
+          <h1>I build things </h1>
+          <h2>for the web.</h2>
+          <p className="desc">
+            I'm a <span>Frontend Developer</span> who creates UX rich performat
+            websites and web applications.
           </p>
-          <Button>Checkout my work</Button>
-          <SocialLinks />
+          <Button
+            to="projects"
+            href="projects"
+            smooth={true}
+            duration={500}
+            exact="true"
+          >
+            <HiCode />
+            View Projects
+          </Button>
+          <ScrollIndicator />
         </HeroText>
+        <HeroImg>
+          <HeroSVG />
+        </HeroImg>
       </HeroContainer>
     </StyledHero>
   );

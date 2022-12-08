@@ -10,9 +10,14 @@ export const Heading = styled.h2`
   font-size: 2.5rem;
   margin-bottom: 2rem;
   font-weight: 400;
+  color: ${({ theme }) => theme.colors.heading};
 
+  @media ${device.tablet} {
+    font-size: 2.2rem;
+    margin-bottom: 1.4rem;
+  }
   @media ${device.mobile} {
-    font-size: 2rem;
-    margin-bottom: 1.6rem;
+    font-size: 1.8rem;
+    margin-bottom: 1.3rem;
   }
 `;

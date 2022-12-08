@@ -5,11 +5,11 @@ export const StyledContact = styled.section`
   padding: 6rem 1.8rem;
 
   @media ${device.tablet} {
-    padding: 3.5rem 1.8rem 6rem;
+    padding: 4.2rem 1.8rem;
   }
 
   @media ${device.mobile} {
-    padding: 3rem 1.2rem 5rem;
+    padding: 3.8rem 1.2rem;
   }
 `;
 
@@ -26,11 +26,11 @@ export const Row = styled.div`
 
   @media ${device.tablet} {
     grid-template-columns: 1fr;
-    gap: 5rem;
+    gap: 4rem;
   }
 
   @media ${device.mobile} {
-    gap: 4rem;
+    gap: 3rem;
   }
 `;
 
@@ -48,7 +48,8 @@ export const FormControl = styled.div`
   label {
     font-size: 0.95rem;
     margin-bottom: 0.2rem;
-    font-weight: 500;
+    font-weight: 600;
+    color: ${({ theme }) => theme.colors.heading};
   }
 
   input,
@@ -58,14 +59,15 @@ export const FormControl = styled.div`
     min-width: 100%;
     font-size: 1rem;
     border: 1px solid #a1a1a1;
-    border-radius: 4px;
+    border-radius: ${({ theme }) => theme.borderRadius};
+  }
+  textarea {
+    resize: vertical;
   }
 
   input:focus,
   textarea:focus {
     outline-offset: unset;
-    /* outline: 1px solid ${({ theme }) => theme.colors.primary};
-    border-color: ${({ theme }) => theme.colors.primary}; */
     outline: 1px solid currentColor;
     border-color: currentColor;
   }
@@ -78,7 +80,7 @@ export const FormControl = styled.div`
 
   @media ${device.mobile} {
     label {
-      font-size: 0.95rem;
+      font-size: 0.9rem;
     }
 
     input,
@@ -90,10 +92,10 @@ export const FormControl = styled.div`
 `;
 
 export const Button = styled.button`
-  padding: 1em 0.9em;
+  padding: 0.9em 1em;
   border-radius: 4px;
   background: ${({ theme }) => theme.colors.primary};
-  font-size: 0.9rem;
+  font-size: 1rem;
   color: #fff;
   transition: ${({ theme }) => theme.transition};
   display: flex;
@@ -102,7 +104,7 @@ export const Button = styled.button`
 
   &:hover,
   &:focus {
-    background: #7042f0;
+    background: ${({ theme }) => theme.colors.hoverPrimary};
   }
 
   @media ${device.mobile} {
@@ -110,59 +112,98 @@ export const Button = styled.button`
   }
 `;
 
-export const Info = styled.ul`
-  padding-top: 1.5rem;
-  padding-left: 6rem;
+export const ColInfo = styled.div`
+  /* padding-top: 2rem; */
+  padding-right: 2.5rem;
+  order: -1;
 
-  li {
-    display: flex;
-    gap: 0.7rem;
-    align-items: center;
-    margin-bottom: 1.8rem;
-
-    svg {
-      font-size: 1.2rem;
-      width: 2rem;
-      flex-shrink: 0;
-    }
-    span {
-      letter-spacing: 0.5px;
-      max-width: 18rem;
-    }
-
-    &:last-child {
-      align-items: flex-start;
-
-      svg {
-        font-size: 1.5rem;
-      }
-    }
+  h2 {
+    margin-bottom: 1rem;
+    font-size: 2rem;
+  }
+  p {
+    margin-bottom: 2rem;
+    color: #666666;
+  }
+  small {
+    margin-bottom: 0.4rem;
+    display: block;
   }
 
   @media ${device.laptop} {
-    padding-left: 2rem;
+    padding-left: 1.6rem;
   }
-
   @media ${device.tablet} {
     padding: 0;
+    /* order: -1; */
+  }
+  @media ${device.mobile} {
+    h2 {
+      font-size: 1.4rem;
+    }
+    p {
+      font-size: 0.95rem;
+    }
+  }
+`;
 
-    li {
-      margin-bottom: 1.5rem;
+export const Info = styled.ul`
+  margin-bottom: 2rem;
+  li {
+    display: flex;
+    gap: 1em;
+    align-items: center;
+    margin-bottom: 0.5rem;
 
-      span {
-        letter-spacing: 0.3px;
-      }
+    svg {
+      font-size: 1.1rem;
+      flex-shrink: 0;
     }
   }
 
   @media ${device.mobile} {
     li {
-      margin-bottom: 1.2rem;
+      margin-bottom: 0.3rem;
 
       svg {
         font-size: 1.1rem;
       }
       span {
+        font-size: 0.95rem;
+      }
+    }
+  }
+`;
+
+export const Social = styled.ul`
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+
+  a {
+    border: 1px solid #eaeaea;
+    border-radius: 50%;
+    height: 2.5rem;
+    width: 2.5rem;
+    display: grid;
+    place-content: center;
+    transition: ${({ theme }) => theme.transition};
+    &:hover {
+      border-color: currentColor;
+    }
+  }
+
+  svg {
+    font-size: 1rem;
+  }
+
+  @media ${device.mobile} {
+    gap: 0.8rem;
+    a {
+      height: 2.3rem;
+      width: 2.3rem;
+
+      svg {
         font-size: 0.95rem;
       }
     }

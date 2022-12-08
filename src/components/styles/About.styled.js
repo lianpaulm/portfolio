@@ -3,14 +3,15 @@ import { device } from './Theme';
 
 export const StyledAbout = styled.section`
   padding: 6rem 1.8rem;
-  background: #f4f4f4;
+  background: #f5f5f9;
 
   @media ${device.tablet} {
-    padding: 3.5rem 1.8rem;
+    padding: 4.2rem 1.8rem;
   }
 
   @media ${device.mobile} {
-    padding: 3rem 1.2rem;
+    /* padding: 3rem 1.2rem; */
+    padding: 3.8rem 1.2rem;
   }
 `;
 
@@ -30,7 +31,7 @@ export const Text = styled.div`
 
   span {
     color: ${({ theme }) => theme.colors.primary};
-    font-weight: 600;
+    font-weight: 500;
   }
 
   @media ${device.mobile} {
@@ -38,6 +39,7 @@ export const Text = styled.div`
 
     p {
       font-size: 0.95rem;
+      line-height: 1.65;
     }
     p:first-child {
       margin-bottom: 0.9rem;
@@ -51,64 +53,57 @@ export const Skills = styled.div`
     font-weight: 500;
     letter-spacing: 1px;
     margin-bottom: 2rem;
+    color: ${({ theme }) => theme.colors.heading};
   }
 
   section {
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
-    gap: 2rem 0;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1.3rem;
     margin-bottom: 1rem;
 
-    div {
+    li {
+      border: 1px solid #d5d5d5;
+      overflow: hidden;
+      list-style: none;
       display: flex;
       flex-direction: column;
-      align-items: center;
+      border-radius: ${({ theme }) => theme.borderRadius};
     }
 
-    svg {
-      font-size: 2.5rem;
-      margin-bottom: 1rem;
+    div {
+      height: 8rem;
+      padding: 1.8rem;
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
     }
 
     p {
+      background: #d5d5d5;
       font-weight: 600;
       text-align: center;
-    }
-
-    /* li {
-      display: flex;
-      align-items: center;
-      gap: 0.3rem;
-
-      svg {
-        color: ${({ theme }) => theme.colors.primary};
-        margin-left: -0.3rem;
-      }
-    } */
-  }
-
-  @media ${device.tablet} {
-    section {
-      gap: 3rem;
+      padding: 0.6rem;
     }
   }
 
   @media ${device.mobile} {
     h4 {
-      font-size: 1.3rem;
+      font-size: 1.2rem;
       margin-bottom: 0.8rem;
     }
     section {
-      gap: 2rem;
+      gap: 1rem;
       margin-bottom: 0.5rem;
-      flex-wrap: wrap;
 
-      p {
-        font-size: 0.95rem;
-        margin-bottom: 0.5rem;
+      div {
+        height: 7rem;
+        padding: 1.5rem;
       }
-      li {
-        font-size: 0.95rem;
+      p {
+        font-size: 0.9rem;
       }
     }
   }

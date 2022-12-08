@@ -12,6 +12,7 @@ import {
   MenuIcon,
   Sidebar,
   NavLinkS,
+  Button,
   BlurBG,
 } from './styles/Header.styled';
 
@@ -78,6 +79,14 @@ const Header = () => {
               );
             })}
           </ul>
+          <Button
+            to="/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            secondary
+          >
+            Resume
+          </Button>
         </Navbar>
 
         <MenuIcon onClick={() => setIsOpen(!isOpen)}>
@@ -107,6 +116,14 @@ const Header = () => {
               );
             })}
           </ul>
+          <Button
+            to="/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            secondary
+          >
+            Resume
+          </Button>
         </Sidebar>
       </NavContainer>
     </StyledHeader>

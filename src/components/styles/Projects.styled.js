@@ -1,15 +1,15 @@
-import styled from 'styled-components';
+import styled, { css } from 'styled-components';
 import { device } from './Theme';
 
 export const StyledProjects = styled.section`
   padding: 6rem 1.8rem;
 
   @media ${device.tablet} {
-    padding: 3.5rem 1.8rem;
+    padding: 4.2rem 1.8rem;
   }
 
   @media ${device.mobile} {
-    padding: 3rem 1.2rem 3.5rem;
+    padding: 3.8rem 1.2rem;
   }
 `;
 
@@ -26,10 +26,27 @@ export const CardsWrapper = styled.div`
 
   @media ${device.tablet} {
     gap: 3rem;
+
+    & > div:not(:last-child) {
+      border-bottom: 1px solid rgba(31, 56, 74, 0.15);
+      padding-bottom: 3rem;
+    }
+  }
+`;
+
+export const Heading = styled.h2`
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  font-weight: 400;
+  color: ${({ theme }) => theme.colors.heading};
+
+  @media ${device.tablet} {
+    font-size: 2.2rem;
+    margin-bottom: 1.6rem;
   }
 
   @media ${device.mobile} {
-    gap: 2rem;
+    font-size: 1.8rem;
   }
 `;
 
@@ -42,99 +59,16 @@ export const Card = styled.div`
   margin: 0 auto;
   position: relative;
 
-  @media ${device.laptop} {
-    grid-template-columns: 45% auto;
-    gap: 1rem;
-  }
-
   @media ${device.tablet} {
     grid-template-columns: 1fr;
-
-    .desc {
-      z-index: 10;
-      padding: 2rem;
-      color: #fff;
-
-      h3 {
-        color: #d6c2ff;
-      }
-
-      h4 {
-        color: #fff;
-      }
-
-      a {
-        color: #d6c2ff;
-        border: 1px solid #d6c2ff;
-      }
-
-      a:hover,
-      a:focus {
-        background-color: #d6c2ff;
-        color: #222;
-      }
-
-      li {
-        color: #fff;
-        background-color: transparent;
-        border: 1px solid #fff;
-      }
-    }
-
-    .img {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-
-      &::before {
-        content: '';
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        background: rgba(39, 39, 39, 0.95);
-        border-radius: 4px;
-      }
-
-      img {
-        border-radius: 4px;
-        object-fit: cover;
-        height: 100%;
-        width: 100%;
-      }
-    }
-  }
-
-  @media ${device.mobile} {
-    .desc {
-      padding: 1.5rem;
-
-      h3 {
-        font-size: 0.75rem;
-      }
-      h4 {
-        font-size: 1.65rem;
-        margin-bottom: 0.8rem;
-      }
-      p {
-        font-size: 0.925rem;
-      }
-      li {
-        font-size: 0.75rem;
-      }
-      a {
-        font-size: 0.9rem;
-      }
-    }
+    gap: 1.5rem;
   }
 `;
 
 export const Desc = styled.div`
   h3 {
-    font-size: 0.95rem;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
     color: ${({ theme }) => theme.colors.primary};
     font-family: ${({ theme }) => theme.fonts.body};
     text-transform: uppercase;
@@ -142,10 +76,12 @@ export const Desc = styled.div`
   }
 
   h4 {
-    font-family: ${({ theme }) => theme.fonts.body};
+    font-family: ${({ theme }) => theme.fonts.heading};
+    color: ${({ theme }) => theme.colors.heading};
+
     font-size: 1.9rem;
-    font-weight: 800;
-    margin-bottom: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.8rem;
   }
 
   p {
@@ -160,7 +96,32 @@ export const Desc = styled.div`
     p {
       background: #f4f4f4;
       padding: 1rem;
-      border-radius: 4px;
+      border-radius: ${({ theme }) => theme.borderRadius};
+    }
+  }
+
+  @media ${device.tablet} {
+    order: 1;
+  }
+
+  @media ${device.mobile} {
+    h3 {
+      font-size: 0.8rem;
+    }
+    h4 {
+      font-size: 1.65rem;
+      margin-bottom: 0.6rem;
+    }
+    p {
+      font-size: 0.95rem;
+      margin-bottom: 1.05rem;
+      line-height: 1.65;
+    }
+    li {
+      font-size: 0.75rem;
+    }
+    a {
+      font-size: 0.95rem;
     }
   }
 `;
@@ -169,46 +130,70 @@ export const Technologies = styled.ul`
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
-  margin-bottom: 1.6rem;
+  margin-bottom: 1.65rem;
 
   li {
     font-size: 0.8rem;
-    /* color: #f4f4f4;
-    background-color: #333;
-    border: 1px solid #333; */
-    color: #333;
+    color: ${({ theme }) => theme.colors.text};
     background-color: #fff;
     border: 1px solid currentColor;
     padding: 0 0.6em;
     border-radius: 1rem;
+  }
+
+  @media ${device.mobile} {
+    margin-bottom: 1.5rem;
+    gap: 0.6rem;
+
+    li {
+      font-size: 0.75rem;
+    }
   }
 `;
 
 export const Links = styled.div`
   display: flex;
   gap: 1rem;
+`;
 
-  a {
-    display: flex;
-    align-items: center;
-    gap: 0.45em;
-    border: 1px solid ${({ theme }) => theme.colors.primary};
-    padding: 0.25em 0.85em;
-    border-radius: 4px;
-    transition: ${({ theme }) => theme.transition};
-    color: ${({ theme }) => theme.colors.primary};
+export const LinkBtn = styled.a`
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
+  border: 1px solid ${({ theme }) => theme.colors.primary};
+  background: ${({ theme }) => theme.colors.primary};
+  padding: 0.35em 1.25em;
+  border-radius: ${({ theme }) => theme.borderRadius};
+  transition: ${({ theme }) => theme.transition};
+  color: ${({ theme }) => theme.colors.primary};
+  color: #fff;
 
-    &:hover,
-    &:focus {
-      color: #fff;
-      background: ${({ theme }) => theme.colors.primary};
-    }
+  &:hover,
+  &:focus {
+    color: #fff;
+    background: ${({ theme }) => theme.colors.hoverPrimary};
+    border: 1px solid ${({ theme }) => theme.colors.hoverPrimary};
   }
+
+  ${(props) =>
+    props.secondary &&
+    css`
+      background: none;
+      color: ${({ theme }) => theme.colors.primary};
+
+      &:hover,
+      &:focus {
+        background: ${({ theme }) => theme.colors.hoverSecondary};
+        color: ${({ theme }) => theme.colors.primary};
+        border: 1px solid ${({ theme }) => theme.colors.primary};
+      }
+    `};
 `;
 
 export const ImageLink = styled.a`
   overflow: hidden;
   position: relative;
+  border-radius: ${({ theme }) => theme.borderRadius};
 
   img {
     transition: 200ms;

@@ -12,11 +12,11 @@ const About = () => {
         <Text>
           <p>
             Hello! My name is <span>Lian Paul</span> and I’m a web developer
-            with a passion for <span>front end development</span>. I’m currently
-            a fourth year student at Access Computer College pursuing a
-            bachelor’s degree in information and technology. I aspire toward a
-            career that will allow me to channel my creativity through crafting
-            beautiful software and engaging experiences.
+            with a passion for <span>front end development</span>. I’m a recent
+            college graduate at Access Computer College with degree of Bachelor
+            of Science in Information Technology. I aspire toward a career that
+            will allow me to channel my creativity through crafting beautiful
+            websites, web apps and engaging experiences.
           </p>
           <p>
             I have a passion for coding and challenging myself creatively. I
@@ -26,14 +26,14 @@ const About = () => {
         </Text>
 
         <Skills>
-          <h4>Top Expertise</h4>
+          <h4>Here are the technologies I have worked with</h4>
           <section>
             {expertise.map((item, i) => {
               return (
-                <div key={i}>
-                  {item.icon}
+                <li key={i}>
+                  <div>{item.icon}</div>
                   <p>{item.text}</p>
-                </div>
+                </li>
               );
             })}
           </section>

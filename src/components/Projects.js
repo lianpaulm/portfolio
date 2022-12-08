@@ -2,17 +2,18 @@ import React from 'react';
 import {
   StyledProjects,
   Container,
+  Heading,
   CardsWrapper,
   Card,
   Desc,
   Technologies,
   Links,
+  LinkBtn,
   ImageLink,
 } from './styles/Projects.styled';
 
 import { FiExternalLink, FiGithub } from 'react-icons/fi';
 import { projects } from '../data';
-import { Heading } from './styles/SharedStyles';
 
 const Projects = () => {
   return (
@@ -32,7 +33,7 @@ const Projects = () => {
             } = project;
             return (
               <Card key={id}>
-                <Desc className="desc">
+                <Desc>
                   <h3>{subtitle}</h3>
                   <h4>{title}</h4>
                   <p>{description}</p>
@@ -42,27 +43,27 @@ const Projects = () => {
                     })}
                   </Technologies>
                   <Links>
-                    <a
+                    <LinkBtn
                       href={links.live}
                       target="_blank"
                       rel="noopener noreferrer"
                     >
                       <FiExternalLink />
                       Live
-                    </a>
-                    <a
+                    </LinkBtn>
+                    <LinkBtn
+                      secondary
                       href={links.github}
                       target="_blank"
                       rel="noopener noreferrer"
                     >
                       <FiGithub />
                       Github
-                    </a>
+                    </LinkBtn>
                   </Links>
                 </Desc>
 
                 <ImageLink
-                  className="img"
                   href={links.live}
                   target="_blank"
                   rel="noopener noreferrer"

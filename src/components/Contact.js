@@ -1,11 +1,12 @@
 import React, { useRef } from 'react';
 import emailjs from '@emailjs/browser';
-import { contactInfo } from '../data';
+import { contactInfo, socialIcons } from '../data';
 import { FiSend } from 'react-icons/fi';
 import { useForm } from 'react-hook-form';
 import {
   Button,
   Col,
+  ColInfo,
   Container,
   Form,
   FormControl,
@@ -13,8 +14,9 @@ import {
   Row,
   StyledContact,
   Error,
+  Social,
 } from './styles/Contact.styled';
-import { Heading } from './styles/SharedStyles';
+// import { Heading } from './styles/SharedStyles';
 
 const Contact = () => {
   const {
@@ -49,9 +51,9 @@ const Contact = () => {
   return (
     <StyledContact id="contact">
       <Container>
-        <Heading>Get in touch</Heading>
         <Row>
           <Col>
+            {/* <Heading>Get in touch</Heading> */}
             <Form ref={form} onSubmit={handleSubmit(submitHandler)}>
               <FormControl>
                 <label htmlFor="name">Name</label>
@@ -100,7 +102,16 @@ const Contact = () => {
               </Button>
             </Form>
           </Col>
-          <Col>
+          <ColInfo>
+            <h2>Let's work together on your next project.</h2>
+            <p>
+              I'm always happy to hear about exciting opportunities, join in
+              interesting conversations, and build valuable connections. Let's
+              connect!
+            </p>
+            <small>
+              You can fill out the form or contact me via email or phone number
+            </small>
             <Info>
               {contactInfo.map((item, i) => {
                 return (
@@ -111,7 +122,23 @@ const Contact = () => {
                 );
               })}
             </Info>
-          </Col>
+            <small>Find me Elsewhere</small>
+            <Social>
+              {socialIcons.map((item, i) => {
+                return (
+                  <li key={i}>
+                    <a
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {item.icon}
+                    </a>
+                  </li>
+                );
+              })}
+            </Social>
+          </ColInfo>
         </Row>
       </Container>
     </StyledContact>
