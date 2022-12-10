@@ -32,21 +32,6 @@ export const navLinks = [
   },
 ];
 
-export const socialLinks = [
-  {
-    id: 1,
-    url: 'https://github.com/lianpaulm',
-    text: 'github',
-    icon: <FaGithub />,
-  },
-  {
-    id: 2,
-    url: 'mailto: lianpaulmolo08@gmail.com',
-    text: 'email',
-    icon: <FaRegEnvelope />,
-  },
-];
-
 export const projects = [
   {
     id: 1,
@@ -213,32 +198,28 @@ export const contactInfo = [
     text: '0965-671-6385',
     icon: <FaPhoneAlt />,
   },
-  // {
-  //   text: 'Block 16 Lot 36 Saint Paul St. San Rafael 4, San Jose Del Monte City, Bulacan',
-  //   icon: <MdLocationOn />,
-  // },
 ];
 
 export const socialIcons = [
   {
-    text: 'linkedin',
+    text: 'LinkedIn',
     icon: <FaLinkedinIn />,
+    url: 'https://www.linkedin.com/in/lianpaulmolo/',
+  },
+  // {
+  //   text: 'twitter',
+  //   icon: <FaTwitter />,
+  //   url: '/',
+  // },
+  {
+    text: 'GitHub',
+    icon: <FaGithub />,
     url: 'https://github.com/lianpaulm',
   },
   {
-    text: 'twitter',
-    icon: <FaTwitter />,
-    url: '/',
-  },
-  {
-    text: 'github',
-    icon: <FaGithub />,
-    url: '/',
-  },
-  {
-    text: 'frontendmentor',
+    text: 'Frontend Mentor',
     icon: <SiFrontendmentor />,
-    url: '/',
+    url: 'https://www.frontendmentor.io/profile/lianpaulm/solutions',
   },
 ];
 

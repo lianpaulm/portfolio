@@ -32,10 +32,10 @@ const Contact = () => {
     console.log(data);
     emailjs
       .sendForm(
-        'service_npi6kbb',
-        'template_ac8fzpe',
+        'service_0dp34rp',
+        'template_8or8agi',
         form.current,
-        'RA9xI5MkfucVZepw5'
+        'CSzgTHFQ9-dlCqoyz'
       )
       .then(
         (result) => {
@@ -131,6 +131,7 @@ const Contact = () => {
                       href={item.url}
                       target="_blank"
                       rel="noopener noreferrer"
+                      title={item.text}
                     >
                       {item.icon}
                     </a>
