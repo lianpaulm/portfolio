@@ -12,16 +12,16 @@ const About = () => {
         <Text>
           <p>
             Hello! My name is <span>Lian Paul</span> and I’m a web developer
-            with a passion for <span>front end development</span>. I’m a recent
-            college graduate at Access Computer College with degree of Bachelor
-            of Science in Information Technology. I aspire toward a career that
+            with a passion for <span>front end development</span>. I recently
+            graduated from Access Computer College with degree of Bachelor of
+            Science in Information Technology. I aspire toward a career that
             will allow me to channel my creativity through crafting beautiful
-            websites, web apps and engaging experiences.
+            websites, web applications and engaging experiences.
           </p>
           <p>
-            I have a passion for coding and challenging myself creatively. I
-            enjoy learning new skills daily, and staying connected, and involved
-            with my fellow developers.
+            I have a passion for coding and challenging myself creatively. I'm
+            continuously learning and improving my skills each day, where my
+            focus is on JavaScript, React, and Next.js
           </p>
         </Text>
 

@@ -79,12 +79,7 @@ const Header = () => {
               );
             })}
           </ul>
-          <Button
-            to="/resume.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            secondary
-          >
+          <Button to="/resume.pdf" target="_blank" rel="noopener noreferrer">
             Resume
           </Button>
         </Navbar>
@@ -116,12 +111,7 @@ const Header = () => {
               );
             })}
           </ul>
-          <Button
-            to="/resume.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            secondary
-          >
+          <Button to="/resume.pdf" target="_blank" rel="noopener noreferrer">
             Resume
           </Button>
         </Sidebar>

@@ -9,7 +9,7 @@ import {
   Button,
 } from './styles/Hero.styled';
 import { HiCode } from 'react-icons/hi';
-import { HeroSVG } from '../data';
+import { ReactComponent as HeroSVG } from '../assets/hero-img.svg';
 
 const Hero = () => {
   return (
@@ -20,7 +20,7 @@ const Hero = () => {
           <h1>I build things </h1>
           <h2>for the web.</h2>
           <p className="desc">
-            I'm a <span>Frontend Developer</span> who creates UX rich performat
+            I'm a <span>Frontend Developer</span> who creates UX rich performant
             websites and web applications.
           </p>
           <Button
