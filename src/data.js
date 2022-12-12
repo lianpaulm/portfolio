@@ -38,7 +38,7 @@ export const projects = [
     subtitle: 'Ecommerce Website',
     title: 'BakedbyLey',
     description:
-      'An Ecommerce Bakery Website built using the MERN stack that allows customers to their view a menu of cakes, add to cart or purchase them.',
+      'An Ecommerce Bakery Website built using the MERN stack that allows customers to view a menu of cakes, order options, add to cart and checkout.',
     technologies: ['React', 'Redux', 'Node.js', 'Express', 'MongoDB'],
     links: {
       live: 'https://bakedbyley.vercel.app/',

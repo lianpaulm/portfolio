@@ -168,12 +168,12 @@ export const ScrollIndicator = styled.div`
 
   &::before {
     content: '';
-    width: 0.5rem;
-    height: 0.5rem;
+    width: 0.4rem;
+    height: 0.4rem;
     border-radius: 50%;
     background: ${({ theme }) => theme.colors.primary};
     position: absolute;
-    right: 50%;
+    right: 49%;
     transform: translateX(50%);
     animation: scroll 2.5s infinite;
   }
