@@ -20,7 +20,7 @@ const Hero = () => {
           <h1>I build things </h1>
           <h2>for the web.</h2>
           <p className="desc">
-            I'm a <span>Frontend Developer</span> who creates UX rich performant
+            I'm a <span>Front-End Developer</span> who creates UX rich performant
             websites and web applications.
           </p>
           <Button

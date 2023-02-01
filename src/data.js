@@ -38,7 +38,7 @@ export const projects = [
     subtitle: 'Ecommerce Website',
     title: 'BakedbyLey',
     description:
-      'An Ecommerce Bakery Website built using the MERN stack that allows customers to view a menu of cakes, order options, add to cart and checkout.',
+      'An e-commerce website for cake ordering system with a subdomain for admin\'s content management system with RESTful API using Express and MongoDB',
     technologies: ['React', 'Redux', 'Node.js', 'Express', 'MongoDB'],
     links: {
       live: 'https://bakedbyley.vercel.app/',
@@ -58,6 +58,19 @@ export const projects = [
       github: 'https://github.com/lianpaulm/entertainment-web-app',
     },
     image: '/images/thumbnail2.png',
+  },
+  {
+    id: 3,
+    subtitle: 'Digital Banking Landing Page',
+    title: 'Easybank',
+    description:
+      'A beautiful responsive digital banking landing page built with React and Tailwind CSS, along with contemporary CSS techniques.',
+    technologies: ['React', 'Tailwind CSS', 'Vite'],
+    links: {
+      live: 'https://lp-easybank-landing-page.vercel.app/',
+      github: 'https://github.com/lianpaulm/easybank-landing-page',
+    },
+    image: '/images/thumbnail3.jpg',
   },
 ];
 
@@ -97,15 +110,15 @@ export const expertise = [
       />
     ),
   },
-  {
-    text: 'Redux',
-    icon: (
-      <img
-        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg"
-        alt="redux-logo"
-      />
-    ),
-  },
+  // {
+  //   text: 'Redux',
+  //   icon: (
+  //     <img
+  //       src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg"
+  //       alt="redux-logo"
+  //     />
+  //   ),
+  // },
   {
     text: 'Next.js',
     icon: (
@@ -142,15 +155,15 @@ export const expertise = [
       />
     ),
   },
-  // {
-  //   text: 'Tailwind CSS',
-  //   icon: (
-  //     <img
-  //       src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg"
-  //       alt="tailwindcss-logo"
-  //     />
-  //   ),
-  // },
+  {
+    text: 'Tailwind CSS',
+    icon: (
+      <img
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg"
+        alt="tailwindcss-logo"
+      />
+    ),
+  },
   // {
   //   text: 'Styled Components',
   //   icon: (

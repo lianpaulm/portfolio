@@ -11,8 +11,8 @@ const About = () => {
         <Heading>About me</Heading>
         <Text>
           <p>
-            Hello! My name is <span>Lian Paul</span> and I’m a web developer
-            with a passion for <span>front end development</span>. I recently
+            Hi! My name is <span>Lian Paul Molo</span> and I’m a web developer
+            with a passion for <span>front-end development</span>. I recently
             graduated from Access Computer College with a degree of Bachelor of
             Science in Information Technology. I aspire toward a career that
             will allow me to channel my creativity through crafting beautiful

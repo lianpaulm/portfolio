@@ -22,7 +22,7 @@ export const Container = styled.div`
 `;
 
 export const Text = styled.div`
-  max-width: 47.5rem;
+  max-width: 48.4rem;
   margin-bottom: 4rem;
 
   p:first-child {
@@ -70,6 +70,9 @@ export const Skills = styled.div`
       flex-direction: column;
       border-radius: ${({ theme }) => theme.borderRadius};
     }
+    li:nth-child(9) p{
+      font-size: .9rem;
+    }
 
     div {
       height: 8rem;
@@ -85,7 +88,10 @@ export const Skills = styled.div`
       background: #d5d5d5;
       font-weight: 600;
       text-align: center;
-      padding: 0.6rem;
+      height: 3rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
     }
   }
 
