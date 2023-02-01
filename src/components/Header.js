@@ -56,7 +56,7 @@ const Header = () => {
     <StyledHeader isShow={isShow} isChange={isChange}>
       <NavContainer>
         <Logo to="/" onClick={() => scroll.scrollToTop()}>
-          lp.
+          LP
         </Logo>
 
         <Navbar>
@@ -111,7 +111,7 @@ const Header = () => {
               );
             })}
           </ul>
-          <Button to="/resume.pdf" target="_blank" rel="noopener noreferrer">
+          <Button to="/Lian-Paul-Molo-Resume.pdf" target="_blank" rel="noopener noreferrer">
             Resume
           </Button>
         </Sidebar>

@@ -38,14 +38,14 @@ export const StyledHeader = styled.header`
 `;
 
 export const Logo = styled(LinkR)`
-  font-family: ${({ theme }) => theme.fonts.logo};
-  font-size: 1.6rem;
+  font-family: ${({ theme }) => theme.fonts.heading};
+  font-size: 1.5rem;
   font-weight: 800;
-  color: ${({ theme }) => theme.colors.heading};
+  color: #333;
   border-radius: ${({ theme }) => theme.borderRadius};
 
   @media ${device.tablet} {
-    font-size: 1.5rem;
+    font-size: 1.4rem;
   }
 `;
 

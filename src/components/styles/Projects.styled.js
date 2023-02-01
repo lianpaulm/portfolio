@@ -79,8 +79,8 @@ export const Desc = styled.div`
     font-family: ${({ theme }) => theme.fonts.heading};
     color: ${({ theme }) => theme.colors.heading};
 
-    font-size: 1.9rem;
-    font-weight: 600;
+    font-size: 2rem;
+    font-weight: 900;
     margin-bottom: 0.8rem;
   }
 

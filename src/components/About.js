@@ -11,22 +11,17 @@ const About = () => {
         <Heading>About me</Heading>
         <Text>
           <p>
-            Hi! My name is <span>Lian Paul Molo</span> and I’m a web developer
-            with a passion for <span>front-end development</span>. I recently
-            graduated from Access Computer College with a degree of Bachelor of
-            Science in Information Technology. I aspire toward a career that
-            will allow me to channel my creativity through crafting beautiful
-            websites, web applications and engaging experiences.
+          Hello! My name is <span>Lian Paul Molo</span> and I am a driven <span>front-end developer</span> with a passion for creating visually appealing and user-friendly websites and web applications. I recently graduated from Access Computer College with a Bachelor of Science in Information Technology and am eager to apply my education and skills in a challenging and dynamic work environment.
           </p>
-          <p>
+          {/* <p>
             I have a passion for coding and challenging myself creatively. I'm
             continuously learning and improving my skills each day, where my
             focus is on JavaScript, React, and Next.js
-          </p>
+          </p> */}
         </Text>
 
         <Skills>
-          <h4>Here are the technologies I have worked with</h4>
+          <h4>Here are the technologies I’ve been working with.</h4>
           <section>
             {expertise.map((item, i) => {
               return (
