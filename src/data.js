@@ -70,7 +70,7 @@ export const projects = [
       live: 'https://lp-easybank-landing-page.vercel.app/',
       github: 'https://github.com/lianpaulm/easybank-landing-page',
     },
-    image: '/images/thumbnail3.jpg',
+    image: '/images/thumbnail3.png',
   },
 ];
 
